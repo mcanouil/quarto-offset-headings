@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- build: Update the vendored Lua modules to 2.14.0 and the schema module to 2.4.0.
+
 ## 0.6.1 (2026-11-27)
 
 - fix: Strip the `offset-headings-recursive`, `offset-headings-max-level` and `offset-headings-depth` attributes from a heading that has no `offset-headings-by`, so they no longer leak into the output. (#38)
