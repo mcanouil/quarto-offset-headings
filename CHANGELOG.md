@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.6.3 (2026-12-01)
+
 - build: Update the vendored Lua modules to 2.15.0 and the schema module to 2.5.0.
 - fix: Stop declaring `true` and `0` as the defaults of the `offset-headings-recursive` and `offset-headings-depth` heading attributes. A heading that omits them takes the document-level `recursive` and `depth` options, as the documentation says.
 
