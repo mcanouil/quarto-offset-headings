@@ -317,12 +317,11 @@ local function process_pandoc(doc)
     if original_level == MIN_LEVEL then
       has_level_one = true
     end
-    -- Validates the whole Header group in one call, and merges in the
-    -- schema's own `default:` for every attribute this element did not
-    -- write. That merge is exactly why each read below tests the RAW
-    -- attribute for presence first: the merged table cannot tell "the
-    -- document wrote the default" from "the document wrote nothing", and
-    -- only the latter may fall back to the document-level option.
+    -- Checks every attribute group that applies to the heading in one call.
+    -- The schema gives `offset-headings-by` a `default:`, so the merged table
+    -- cannot tell a written 0 from an absent attribute. That is why each read
+    -- below tests the RAW attribute for presence first: only an attribute the
+    -- document wrote may override the document-level option.
     local resolved = checker:element(header) or {}
 
     local raw_offset = header.attributes[OFFSET_ATTRIBUTE]
