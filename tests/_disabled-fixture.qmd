@@ -1,0 +1,14 @@
+---
+title: "disabled fixture"
+format: html
+filters:
+  - offset-headings
+extensions:
+  offset-headings:
+    enabled: false
+    by: 1
+---
+
+## Section heading
+
+Body text.

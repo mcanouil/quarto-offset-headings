@@ -1,0 +1,13 @@
+---
+title: "enabled fixture"
+format: html
+filters:
+  - offset-headings
+extensions:
+  offset-headings:
+    by: 1
+---
+
+## Section heading
+
+Body text.
