@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- feat: Add the `enabled` option to switch the extension off on a page.
+- feat: Add the `enabled` option to switch the extension off on a page. (#47)
 
 ## 0.6.3 (2026-12-01)
 
