@@ -15,6 +15,17 @@ quarto add mcanouil/quarto-offset-headings@0.6.3
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.offset-headings` in the front matter of a page.
+The extension then leaves the headings of that page as they are.
+
+```yaml
+extensions:
+  offset-headings:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-offset-headings/>: every option and attribute, how the offsets combine, the cascade and its depth limit, and the interaction with Quarto's automatic heading shift.
