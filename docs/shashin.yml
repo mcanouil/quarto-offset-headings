@@ -1,0 +1,38 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-offset-headings"
+inputs:
+  - _samples
+  - ../_extensions/offset-headings
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: before-html-light
+    source: _output/before.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+  - name: after-html-light
+    source: _output/after.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+  - name: before-html-dark
+    source: _output/before.html
+    kind: html
+    scheme: dark
+    viewport: {width: 1280, height: 800}
+  - name: after-html-dark
+    source: _output/after.html
+    kind: html
+    scheme: dark
+    viewport: {width: 1280, height: 800}
+  - name: before-typst-1
+    source: _output/before.pdf
+    kind: pdf
+    target: "1"
+  - name: after-typst-1
+    source: _output/after.pdf
+    kind: pdf
+    target: "1"
