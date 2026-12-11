@@ -1,0 +1,51 @@
+---
+title: "Handbook"
+subtitle: "Without offset-headings"
+toc: true
+toc-depth: 3
+number-sections: true
+format:
+  html:
+    output-file: before.html
+    theme:
+      light: cosmo
+      dark: darkly
+    respect-user-color-scheme: true
+  typst:
+    output-file: before.pdf
+    keep-typ: false
+---
+
+# Getting started
+
+This chapter is a document of its own.
+It starts at level one, as a standalone section should.
+
+## Overview
+
+A short description of what the handbook covers.
+
+# Installation
+
+This section was written to stand alone, so it starts at level one.
+Dropped into the handbook, it sits beside the chapter above.
+
+## Requirements
+
+A recent release is enough.
+
+## Steps
+
+Follow the steps in order.
+
+# Usage
+
+This section was also written to stand alone.
+
+## Basics
+
+The first things to try.
+
+## Going further
+
+Options for larger projects.
