@@ -63,7 +63,7 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 
 :::
 
-## See it in each format
+## HTML and Typst output
 
 The same handbook is rendered twice, with numbered sections and a contents list.
 In the second copy, the Installation and Usage sections carry `offset-headings-by="1"`, so they move under Getting started.
