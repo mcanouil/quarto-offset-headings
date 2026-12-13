@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -57,6 +58,36 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+:::
+
+## HTML and Typst output
+
+The same handbook is rendered twice, with numbered sections and a contents list.
+In the second copy, the Installation and Usage sections carry `offset-headings-by="1"`, so they move under Getting started.
+The contents list and the section numbers follow, in HTML and in Typst.
+
+::: {.panel-tabset}
+
+## HTML
+
+::: {layout-ncol=2}
+
+![Without the filter](assets/gallery/before-html.png){group="html" fig-alt="HTML handbook without the filter. The contents list shows Getting started, Installation and Usage as three chapters, 1, 2 and 3, and the page shows Installation as chapter 2 with Requirements and Steps numbered 2.1 and 2.2." width="900" height="800" loading="lazy"}
+
+![With the filter](assets/gallery/after-html.png){group="html" fig-alt="HTML handbook with the filter. The contents list nests Installation and Usage under Getting started as 1.2 and 1.3, and the page shows Installation as section 1.2 with Requirements and Steps numbered 1.2.1 and 1.2.2." width="900" height="800" loading="lazy"}
+
+:::
+
+## Typst
+
+::: {layout-ncol=2}
+
+![Without the filter](assets/gallery/before-typst-1.png){group="typst" fig-alt="First page of the Typst handbook without the filter. The contents list and the headings show Getting started, Installation and Usage as three chapters, 1, 2 and 3, each with sections such as 2.1 Requirements and 2.2 Steps." width="935" height="1005" loading="lazy"}
+
+![With the filter](assets/gallery/after-typst-1.png){group="typst" fig-alt="First page of the Typst handbook with the filter. The contents list and the headings nest Installation and Usage under Getting started as 1.2 and 1.3, with their sections numbered 1.2.a, 1.2.b and 1.3.a." width="935" height="1005" loading="lazy"}
 
 :::
 

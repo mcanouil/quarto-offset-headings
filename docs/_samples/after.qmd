@@ -1,0 +1,53 @@
+---
+title: "Handbook"
+subtitle: "With offset-headings"
+toc: true
+toc-depth: 3
+number-sections: true
+filters:
+  - offset-headings
+format:
+  html:
+    output-file: after.html
+    theme:
+      light: cosmo
+      dark: darkly
+    respect-user-color-scheme: true
+  typst:
+    output-file: after.pdf
+    keep-typ: false
+---
+
+# Getting started
+
+This chapter is a document of its own.
+It starts at level one, as a standalone section should.
+
+## Overview
+
+A short description of what the handbook covers.
+
+# Installation {offset-headings-by="1"}
+
+This section was written to stand alone, so it starts at level one.
+The attribute moves it, and everything under it, down one level.
+
+## Requirements
+
+A recent release is enough.
+
+## Steps
+
+Follow the steps in order.
+
+# Usage {offset-headings-by="1"}
+
+This section was also written to stand alone.
+
+## Basics
+
+The first things to try.
+
+## Going further
+
+Options for larger projects.
