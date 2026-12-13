@@ -75,13 +75,9 @@ The contents list and the section numbers follow, in HTML and in Typst.
 
 ::: {layout-ncol=2}
 
-![Without the filter, light scheme](assets/gallery/before-html-light.png){group="html" fig-alt="HTML handbook without the filter, light scheme. The contents list shows Getting started, Installation and Usage as three numbered chapters, 1, 2 and 3." width="1280" height="800" loading="lazy"}
+![Without the filter](assets/gallery/before-html.png){group="html" fig-alt="HTML handbook without the filter. The contents list shows Getting started, Installation and Usage as three chapters, 1, 2 and 3, and the page shows Installation as chapter 2 with Requirements and Steps numbered 2.1 and 2.2." width="900" height="800" loading="lazy"}
 
-![With the filter, light scheme](assets/gallery/after-html-light.png){group="html" fig-alt="HTML handbook with the filter, light scheme. Installation and Usage sit under Getting started in the contents list, numbered 1.2 and 1.3." width="1280" height="800" loading="lazy"}
-
-![Without the filter, dark scheme](assets/gallery/before-html-dark.png){group="html" fig-alt="HTML handbook without the filter, dark scheme. The contents list shows three numbered chapters, 1, 2 and 3." width="1280" height="800" loading="lazy"}
-
-![With the filter, dark scheme](assets/gallery/after-html-dark.png){group="html" fig-alt="HTML handbook with the filter, dark scheme. Installation and Usage are nested under Getting started, numbered 1.2 and 1.3." width="1280" height="800" loading="lazy"}
+![With the filter](assets/gallery/after-html.png){group="html" fig-alt="HTML handbook with the filter. The contents list nests Installation and Usage under Getting started as 1.2 and 1.3, and the page shows Installation as section 1.2 with Requirements and Steps numbered 1.2.1 and 1.2.2." width="900" height="800" loading="lazy"}
 
 :::
 
@@ -89,9 +85,9 @@ The contents list and the section numbers follow, in HTML and in Typst.
 
 ::: {layout-ncol=2}
 
-![Without the filter](assets/gallery/before-typst-1.png){group="typst" fig-alt="First page of the Typst handbook without the filter. The contents list shows three numbered chapters, 1, 2 and 3." width="935" height="1210" loading="lazy"}
+![Without the filter](assets/gallery/before-typst-1.png){group="typst" fig-alt="First page of the Typst handbook without the filter. The contents list and the headings show Getting started, Installation and Usage as three chapters, 1, 2 and 3, each with sections such as 2.1 Requirements and 2.2 Steps." width="935" height="1005" loading="lazy"}
 
-![With the filter](assets/gallery/after-typst-1.png){group="typst" fig-alt="First page of the Typst handbook with the filter. Installation and Usage are nested under Getting started, numbered 1.2 and 1.3." width="935" height="1210" loading="lazy"}
+![With the filter](assets/gallery/after-typst-1.png){group="typst" fig-alt="First page of the Typst handbook with the filter. The contents list and the headings nest Installation and Usage under Getting started as 1.2 and 1.3, with their sections numbered 1.2.a, 1.2.b and 1.3.a." width="935" height="1005" loading="lazy"}
 
 :::
 

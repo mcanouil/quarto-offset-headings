@@ -10,29 +10,23 @@ inputs:
   - _scripts/render-samples.sh
   - _scripts/sync-extension.sh
 shots:
-  - name: before-html-light
-    source: _output/before.html
-    kind: html
-    viewport: {width: 1280, height: 800}
-  - name: after-html-light
-    source: _output/after.html
-    kind: html
-    viewport: {width: 1280, height: 800}
-  - name: before-html-dark
+  - name: before-html
     source: _output/before.html
     kind: html
     scheme: dark
-    viewport: {width: 1280, height: 800}
-  - name: after-html-dark
+    viewport: {width: 900, height: 800}
+  - name: after-html
     source: _output/after.html
     kind: html
     scheme: dark
-    viewport: {width: 1280, height: 800}
+    viewport: {width: 900, height: 800}
   - name: before-typst-1
     source: _output/before.pdf
     kind: pdf
     target: "1"
+    trim: true
   - name: after-typst-1
     source: _output/after.pdf
     kind: pdf
     target: "1"
+    trim: true
