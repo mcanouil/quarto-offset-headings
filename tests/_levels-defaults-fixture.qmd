@@ -1,0 +1,39 @@
+---
+title: "levels fixture, non-default cascade options"
+format:
+  html:
+    format-links: false
+  typst:
+    keep-typ: true
+shift-heading-level-by: 0
+filters:
+  - offset-headings
+extensions:
+  offset-headings:
+    by: 1
+    max-level: 6
+    recursive: false
+    depth: 1
+---
+
+## Plain
+
+## Alone by default {offset-headings-by="1"}
+
+### Alone by default child
+
+## Cascade {offset-headings-by="1" offset-headings-recursive="true"}
+
+### Within document depth
+
+#### Beyond document depth
+
+## Own depth {offset-headings-by="1" offset-headings-recursive="true" offset-headings-depth="2"}
+
+### One below
+
+#### Two below
+
+## Loose cap {offset-headings-by="5" offset-headings-recursive="true" offset-headings-max-level="8"}
+
+### Loose cap child
