@@ -1,0 +1,11 @@
+---
+title: "shift latex fixture"
+format: latex
+number-sections: true
+filters:
+  - offset-headings
+---
+
+## Only a level two heading
+
+Text.
