@@ -62,6 +62,5 @@ if grep -q 'offset-headings-' _levels-fixture.html _levels-fixture.typ; then
 fi
 if [ "${fail}" -eq 0 ]; then
   echo "OK: the heading levels match the reference."
-  rm -rf _levels-fixture.typ _levels-fixture_files
 fi
 exit "${fail}"
