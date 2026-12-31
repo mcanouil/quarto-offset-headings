@@ -1,0 +1,74 @@
+---
+title: "levels fixture"
+format:
+  html:
+    format-links: false
+  typst:
+    keep-typ: true
+shift-heading-level-by: 0
+filters:
+  - offset-headings
+extensions:
+  offset-headings:
+    by: 1
+    max-level: 6
+    quarto-shift-warning: false
+---
+
+## Plain
+
+## Negative {offset-headings-by="-1"}
+
+### Negative child
+
+## Floor {offset-headings-by="-5" offset-headings-recursive="false"}
+
+## Depth {offset-headings-by="1" offset-headings-depth="1"}
+
+### Within depth
+
+#### Beyond depth
+
+## Alone {offset-headings-by="2" offset-headings-recursive="false"}
+
+### Alone child
+
+## Over cap {offset-headings-by="4"}
+
+### Over cap child
+
+## Own cap {offset-headings-by="3" offset-headings-max-level="4"}
+
+### Own cap child
+
+## Sibling
+
+###### Deep without attribute
+
+## Marker parent {offset-headings-by="1"}
+
+### Marker only {offset-headings-recursive="false"}
+
+#### Marker child
+
+## Callout parent {offset-headings-by="1"}
+
+::: {.callout-note}
+Text before the heading, so that the heading is not the callout title.
+
+### In callout
+
+## Stop in callout
+
+### After stop in callout
+:::
+
+### After callout
+
+::: {.panel-tabset}
+### Tab name
+
+#### In tab
+:::
+
+### After tabset
