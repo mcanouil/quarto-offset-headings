@@ -1,0 +1,12 @@
+---
+title: "shift division fixture"
+format: latex
+number-sections: true
+top-level-division: section
+filters:
+  - offset-headings
+---
+
+## Only a level two heading
+
+Text.

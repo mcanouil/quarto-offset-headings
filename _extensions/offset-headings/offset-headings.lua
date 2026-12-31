@@ -286,15 +286,24 @@ end
 --- predicted, not read. This mirrors quarto-cli's internal rule
 --- (format-typst.ts, format-pdf.ts) and may need updating when Quarto changes
 --- it.
+--- Quarto 1 does not keep "number-sections" or "top-level-division" in the
+--- metadata at this stage, so the writer options answer. Quarto 2 gives a filter
+--- the default writer options and keeps both values in the metadata.
+--- @param meta pandoc.Meta The document metadata
 --- @return boolean True when this output format is subject to the shift.
-local function quarto_may_shift_format()
+local function quarto_may_shift_format(meta)
   if quarto.doc.is_format('typst') then
     return true
   end
   if quarto.doc.is_format('latex') and not quarto.doc.is_format('beamer') then
     local writer_options = PANDOC_WRITER_OPTIONS or {}
-    return writer_options.number_sections == true
+    local numbered = writer_options.number_sections
+    if meta['number-sections'] ~= nil then
+      numbered = meta['number-sections']
+    end
+    return numbered == true
       and writer_options.top_level_division == 'top-level-default'
+      and meta['top-level-division'] == nil
   end
   return false
 end
@@ -445,7 +454,7 @@ local function process_pandoc(doc)
 
   if document_quarto_shift_warning
     and has_heading and not has_level_one
-    and quarto_may_shift_format() then
+    and quarto_may_shift_format(doc.meta) then
     log.log_warning(
       EXTENSION_NAME,
       string.format(

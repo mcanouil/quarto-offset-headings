@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Render the fixtures and check the level of each heading in HTML and Typst,
-# and when the warning about the shift of Quarto appears.
+# and when the warning about the shift of Quarto appears, also for LaTeX.
 # The expected levels follow the rules in docs/reference.qmd.
 set -euo pipefail
 
@@ -51,7 +51,7 @@ fail=0
 # Render one fixture, and set the number of shift warnings in `warnings`.
 render() {
   local log
-  rm -f "$1.html" "$1.typ"
+  rm -f "$1.html" "$1.typ" "$1.tex"
   if ! log=$(QUARTO_SCHEMA_STRICT=1 quarto render "$1.qmd" 2>&1); then
     echo "${log}" >&2
     exit 1
@@ -103,6 +103,18 @@ render _levels-defaults-fixture
 check_levels _levels-defaults-fixture "${expected_defaults}"
 if [ "${warnings}" -ne 1 ]; then
   echo "FAIL: expected the shift warning once, for Typst, got ${warnings}." >&2
+  fail=1
+fi
+
+# LaTeX gets the shift with numbered sections, unless a top-level division is set.
+render _shift-latex-fixture
+if [ "${warnings}" -ne 1 ]; then
+  echo "FAIL: expected the shift warning once, for numbered LaTeX, got ${warnings}." >&2
+  fail=1
+fi
+render _shift-division-fixture
+if [ "${warnings}" -ne 0 ]; then
+  echo "FAIL: the shift warning appeared with a top-level division." >&2
   fail=1
 fi
 

@@ -3,6 +3,7 @@
 ## Unreleased
 
 - fix: A wrong option no longer makes Quarto 2 end with an error. Both versions of Quarto now show a warning and write the page. (#52)
+- fix: Quarto 2 now shows the warning about its automatic heading shift for LaTeX and PDF with numbered sections, as Quarto 1 does.
 
 ## 0.7.0 (2026-12-02)
 
